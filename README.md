@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src=".github/assets/banner.svg" alt="Spotify Premium Rework: landing page em React e GSAP" width="100%">
+<img src=".github/readme/banner.svg" alt="Spotify Premium Rework: landing page em React e GSAP" width="100%">
 
 <br>
 
-<a href="https://spotifyrework.vercel.app/"><img src="https://img.shields.io/badge/VER_AO_VIVO-spotifyrework.vercel.app-1ed760?style=for-the-badge&logo=vercel&logoColor=black&labelColor=111111" alt="Ver o site ao vivo"></a>
+<p>Releitura da landing do <b>Spotify Premium</b> como um muro de lambe-lambe: cada oferta, recurso e plano é um cartaz colado sobre o anterior, com movimento em GSAP.</p>
 
-<br>
+<a href="https://spotifyrework.vercel.app/"><img src="https://img.shields.io/badge/ver_ao_vivo-spotifyrework.vercel.app-1ed760?style=for-the-badge&labelColor=0b0b0c" alt="Ver o site ao vivo"></a>
 
-<img src="https://img.shields.io/badge/React-19-161618?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=161618" alt="React 19">
-<img src="https://img.shields.io/badge/TypeScript-5-161618?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=161618" alt="TypeScript 5">
-<img src="https://img.shields.io/badge/Tailwind-4-161618?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=161618" alt="Tailwind CSS 4">
-<img src="https://img.shields.io/badge/GSAP-3-161618?style=for-the-badge&logo=greensock&logoColor=0AE448&labelColor=161618" alt="GSAP 3">
-<img src="https://img.shields.io/badge/Vite-7-161618?style=for-the-badge&logo=vite&logoColor=646CFF&labelColor=161618" alt="Vite 7">
+<img src="https://img.shields.io/badge/React-19-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=react&logoColor=1ed760" alt="React 19">
+<img src="https://img.shields.io/badge/TypeScript-5-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=typescript&logoColor=1ed760" alt="TypeScript 5">
+<img src="https://img.shields.io/badge/Tailwind-4-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=tailwindcss&logoColor=1ed760" alt="Tailwind 4">
+<img src="https://img.shields.io/badge/GSAP-3-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=greensock&logoColor=1ed760" alt="GSAP 3">
+<img src="https://img.shields.io/badge/Vite-7-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=vite&logoColor=1ed760" alt="Vite 7">
 
 <br>
 
 <sub>
 
-**[Sobre](#-sobre)** &nbsp;·&nbsp; **[Destaques](#-destaques)** &nbsp;·&nbsp; **[Tecnologias](#-tecnologias)** &nbsp;·&nbsp; **[Rodando](#-rodando-localmente)** &nbsp;·&nbsp; **[Estrutura](#-estrutura)** &nbsp;·&nbsp; **[Versões](#-versões)** &nbsp;·&nbsp; **[Observações](#-observações)**
+**[Sobre](#-sobre)** &nbsp;·&nbsp; **[Destaques](#-destaques)** &nbsp;·&nbsp; **[Tecnologias](#-tecnologias)** &nbsp;·&nbsp; **[Rodando localmente](#-rodando-localmente)** &nbsp;·&nbsp; **[Estrutura](#-estrutura)** &nbsp;·&nbsp; **[Versões](#-versões)**
 
 </sub>
 
@@ -26,19 +26,13 @@
 
 <br>
 
-<div align="center">
-  <a href="https://spotifyrework.vercel.app/">
-    <img src=".github/assets/preview.webp" alt="Tela inicial do projeto: a palavra PREMIUM sobre o símbolo do Spotify em verde, cercada por objetos ilustrados de música" width="92%">
-  </a>
-</div>
+<a href="https://spotifyrework.vercel.app/"><img src=".github/assets/preview.webp" alt="Tela inicial do SpotifyRework: a palavra PREMIUM sobre o símbolo do Spotify" width="100%"></a>
 
 <br>
 
 ## ◆ Sobre
 
 Releitura da landing page do **Spotify Premium (Brasil)**, feita como projeto de portfólio para exercitar front-end e movimento. A página vira um **muro de lambe-lambe**: cada oferta, recurso e plano é um cartaz colado sobre o anterior, com fita, cores fortes (rosa, amarelo e verde) e tipografia de cartaz.
-
-**Acesse:** [spotifyrework.vercel.app](https://spotifyrework.vercel.app/)
 
 As decisões de design estão registradas em [`DESIGN.md`](DESIGN.md) e [`PRODUCT.md`](PRODUCT.md), e o mapa do sistema de movimento está em [`docs/motion-map.md`](docs/motion-map.md).
 
@@ -110,3 +104,13 @@ npm run preview   # serve dist/ para conferência
 <br>
 
 <div align="center"><sub>Feito por <a href="https://github.com/gabrielnovaesdev">Gabriel Novaes</a></sub></div>
+
+<br>
+
+---
+
+<div align="center">
+
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
+
+</div>
